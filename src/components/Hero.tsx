@@ -34,7 +34,7 @@ export default function Hero() {
 
                         <div className="flex flex-wrap gap-4">
                             <Link
-                                href="/resume.pdf"
+                                href="/Resume.pdf"
                                 target="_blank"
                                 className="px-8 py-3 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all font-medium flex items-center gap-2"
                             >
